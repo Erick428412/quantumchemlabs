@@ -72,7 +72,7 @@ st.markdown("""
         </style>
 
         <div class="kagaku-header">
-            <h1 class="kagaku-title-text">スタジオ化学 | STUDIO KAGAKU</h1>
+            <h1 class="kagaku-title-text">スタジオ化学</h1>
         </div>
         """, unsafe_allow_html=True)
 #-------------------------------
@@ -107,7 +107,7 @@ def render_mol_local(mol, width=600, height=350):
 # ==========================================================
 # BARRA LATERAL
 # ==========================================================
-
+"""
 st.sidebar.title("⚙️ Configuración")
 
 st.sidebar.header("Entrada molecular")
@@ -116,7 +116,7 @@ smiles_input = st.sidebar.text_input(
     "Ingresa el código SMILES:",
     value="C(O)=C(C)O"
 )
-
+"""
 
 # ==========================================================
 # PESTAÑAS PRINCIPALES
